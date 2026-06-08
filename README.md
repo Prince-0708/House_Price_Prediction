@@ -1,4 +1,4 @@
-# Machine Learning Business Problem Solution (House_Price_Prediction - Practical Skills)
+#  House_Price_Prediction (Machine Learning - Practical Skills)
 
 **Problem:** Real estate pricing in Gurgaon is highly variable and opaque, making it difficult for
 homebuyers, investors, and real estate agents to determine fair market prices for properties.
